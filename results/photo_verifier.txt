@@ -1,0 +1,4 @@
+Trained photo verifier (gradient-boosted trees on DINOv2 + CLIP clues + DINOv2 patch matching)
+train 3,000 artifacts (6,000 examples), validation 300, TEST 300 (reported)
+probability cut-off chosen on validation: 0.32
+TEST accuracy 90.8%  (found the right artifact 91.3%, correctly said 'not in collection' 90.3%)

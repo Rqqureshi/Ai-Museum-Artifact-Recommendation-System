@@ -1,0 +1,39 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets / local settings
+.env
+.env.*
+*.key
+.claude/
+
+# User data (accounts, history, contributions) - never commit
+data/app.db
+data/app.db-*
+
+# Large or re-creatable data (see README: "Getting the data")
+data/raw/
+data/images/
+data/models/
+data/wheels/
+data/processed/*.npy
+
+# Tools and builds
+tools/
+frontend/node_modules/
+frontend/dist/
+
+# Logs and local test files
+results/logs/
+results/contribution_test/
+*.log
+*.err
+
+# OS
+.DS_Store
+Thumbs.db
+
+# shows a student number
+results/screenshots/14_contribution_ai_description.png

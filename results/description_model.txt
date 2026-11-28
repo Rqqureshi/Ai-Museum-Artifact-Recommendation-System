@@ -1,0 +1,6 @@
+Description model test: 200 held-out artifacts with a real museum description
+
+zero_shot    meaning similarity 0.570   ROUGE-L 0.148   avg words 57
+fine_tuned   meaning similarity 0.568   ROUGE-L 0.156   avg words 53
+
+Used for filling: zero_shot

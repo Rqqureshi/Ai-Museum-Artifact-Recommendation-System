@@ -1,0 +1,41 @@
+SELECTED: Potpourri Vase with Cover
+          France | Ceramic | 1800 – 1900
+
+  1. Potpourri Vase with Cover
+     score 0.970 | France | Ceramic | 1800 – 1900 | 3/3 metadata match
+  2. Cover for a Potpourri Vase
+     score 0.232 | France | Ceramic | 1800 – 1900 | 3/3 metadata match
+  3. Cup and Saucer (Tasse et soucoupe)
+     score 0.214 | France | Ceramic | 1600 – 1800 | 2/3 metadata match
+  4. Vase
+     score 0.181 | France | Ceramic | 1600 – 1800 | 2/3 metadata match
+  5. Potpourri Vase with Cover
+     score 0.171 | France | Ceramic | 1600 – 1800 | 2/3 metadata match
+
+SELECTED: The Age of Bronze
+          France | Bronze | 1800 – 1900
+
+  1. The Sirens
+     score 0.164 | France | Bronze | 1800 – 1900 | 3/3 metadata match
+  2. Fallen Caryatid Carrying Her Stone
+     score 0.157 | France | Bronze | 1800 – 1900 | 3/3 metadata match
+  3. Titans, Support for a Vase
+     score 0.131 | France | Ceramic | 1800 – 1900 | 2/3 metadata match
+  4. Statuette of a Young Spearman
+     score 0.125 | Etruscan | Bronze | 1000 BCE – 1 CE | 1/3 metadata match
+  5. The Thinker
+     score 0.124 | France | Bronze | 1800 – 1900 | 3/3 metadata match
+
+SELECTED: Fragment of Silk Taffeta with “Rose and Nightingale” Motif
+          Iran | Textile | 1600 – 1800
+
+  1. Section of Silk Fabric with Falconers Amid Rose Bushes
+     score 0.170 | Iran | Textile | 1600 – 1800 | 3/3 metadata match
+  2. Flower Study of a Wild Rose
+     score 0.120 | Russia | Gold | 1900 and later | 0/3 metadata match
+  3. Fragment of a Corner with Floral Motif
+     score 0.114 | Spain | Textile | 1600 – 1800 | 2/3 metadata match
+  4. Fragment of a furnishing textile
+     score 0.112 | Africa | Textile | 1800 – 1900 | 1/3 metadata match
+  5. Panel from a Casket with Scenes from Courtly Romances
+     score 0.109 | France | Ivory/Bone | 1000 – 1400 | 0/3 metadata match

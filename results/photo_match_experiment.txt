@@ -1,0 +1,8 @@
+Photo search: is the uploaded artifact in the collection? (balanced accuracy = (found + rejected) / 2)
+T and G chosen on 300 VALIDATION copies; numbers below are on 300 separate TEST copies.
+
+CLIP           identifies the right artifact (#1) 70.7% | rule T=0.87, G=0.015 -> accuracy 69.3% (found 49.7%, rejected 89.0%)
+DINOv2         identifies the right artifact (#1) 93.0% | rule T=0.78, G=0.040 -> accuracy 82.8% (found 78.3%, rejected 87.3%)
+CLIP + DINOv2  identifies the right artifact (#1) 94.3% | rule T=0.83, G=0.025 -> accuracy 82.5% (found 78.7%, rejected 86.3%)
+
+Best: DINOv2 (T=0.78, G=0.040)

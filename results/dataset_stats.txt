@@ -1,0 +1,69 @@
+DATASET STATISTICS - Cleveland Museum of Art, 3-D artifacts
+============================================================
+Artifacts:                 2,000
+Departments:               17
+Cultures (after cleaning): 123
+Materials:                 17
+Period bands:              9
+Object types:              40
+Date range:                -4710 to 1999 (negative = BCE)
+
+Completeness (every field is filled for all records):
+  description 100%
+  culture     100%
+  material    100%
+  period      100%
+  image_url   100%
+
+Description length (words):
+  mean 83 | median 74 | min 25 | max 443
+  total words in all texts: 165,811
+  distinct words (rough vocabulary, before TF-IDF cleaning): 24,130
+
+Can Method B work?  For each artifact, how many OTHER artifacts share...
+  at least 1 of 3 fields: median 519, min 100
+  at least 2 of 3 fields: median 70, min 1
+  at least 3 of 3 fields: median 5, min 0
+  artifacts with 5+ others sharing 2 or more fields: 1,984 of 2,000 (99%)
+
+Top cultures:
+  China                         207
+  Italy                         184
+  France                        147
+  Japan                         136
+  Africa                        112
+  Korea                         105
+  Egypt                          98
+  Germany                        93
+  India                          90
+  England                        86
+
+Materials:
+  Ceramic                       491
+  Textile                       329
+  Stone                         234
+  Wood/Lacquer                  206
+  Bronze                        197
+  Gold                          121
+  Silver                        100
+  Iron/Steel                     90
+  Copper/Brass                   52
+  Other                          45
+  Ivory/Bone                     43
+  Glass                          41
+  Jade                           22
+  Enamel                         13
+  Leather                         7
+  Shell/Pearl                     5
+  Paper                           4
+
+Period bands:
+  1600 – 1800                   367
+  1000 – 1400                   296
+  1400 – 1600                   278
+  1800 – 1900                   244
+  1000 BCE – 1 CE               215
+  1900 and later                193
+  500 – 1000                    183
+  1 – 500 CE                    161
+  Before 1000 BCE                63

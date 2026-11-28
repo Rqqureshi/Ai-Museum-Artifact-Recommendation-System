@@ -1,0 +1,15 @@
+Label classifier (logistic regression on MiniLM + CLIP + DINOv2 vectors), 20,000 artifacts
+
+CULTURE: 47 classes, 18,829 labelled artifacts, 139 missing
+  held-out accuracy (all)            76.7%
+  held-out macro F1                  0.560
+  accuracy when >= 70% sure        94.0% (the model is that sure on 60% of test artifacts)
+  majority-class baseline            20.4%
+  filled 39 of 139 missing labels (rest left empty)
+
+MATERIAL: 16 classes, 18,464 labelled artifacts, 1,536 missing
+  held-out accuracy (all)            89.8%
+  held-out macro F1                  0.720
+  accuracy when >= 70% sure        96.1% (the model is that sure on 84% of test artifacts)
+  majority-class baseline            27.2%
+  filled 1,108 of 1,536 missing labels (rest left empty)
